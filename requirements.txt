@@ -1,0 +1,6 @@
+ultralytics
+supervision
+opencv-python
+pandas
+matplotlib
+yt-dlp

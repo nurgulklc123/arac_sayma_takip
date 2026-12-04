@@ -1,0 +1,20 @@
+# Sanal ortam
+.venv/
+
+# Videolar ve veriler (büyük dosyalar + telif hakkı)
+data/raw/*
+data/processed/*
+outputs/*
+!**/.gitkeep
+*.mp4
+*.avi
+*.mov
+*.webm
+
+# Model ağırlıkları
+*.pt
+
+# Python ve sistem dosyaları
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
