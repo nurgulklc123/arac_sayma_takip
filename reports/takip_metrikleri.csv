@@ -1,0 +1,6 @@
+sekans,kosul,num_frames,num_unique_objects,mota,idf1,precision,recall,num_switches,num_misses,num_false_positives
+detrac_61_MVI_39031,"gündüz, sakin",1470,46,0.742,0.785,0.977,0.764,36,2445,190
+detrac_74_MVI_40714,"gündüz, yoğun",1180,62,0.716,0.795,0.949,0.758,38,8222,1371
+detrac_81_MVI_40772,gece,1200,61,0.909,0.951,0.976,0.933,8,1047,363
+detrac_94_MVI_40891,"ıslak zemin, yoğun",1545,68,0.757,0.805,0.957,0.794,68,5785,996
+OVERALL,hepsi,5395,237,0.766,0.826,0.96,0.801,150,17499,2920
